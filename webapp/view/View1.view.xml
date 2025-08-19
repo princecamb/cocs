@@ -1,0 +1,12 @@
+<mvc:View controllerName="cocsapproval.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <Button id="_IDGenButton" 
+                text="Raise COCS Request" 
+                press=".onRaiseCocsRequest" />
+        </content>
+    </Page>
+</mvc:View>
